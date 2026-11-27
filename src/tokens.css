@@ -1,0 +1,69 @@
+/* Standalone design tokens. The hosted build injects its brand fonts; here we
+   fall back to close system equivalents (Georgia for the display face, the
+   system grotesk for text). */
+
+html:root {
+    --ds-font-text: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, "Noto Sans Arabic", "Segoe UI", sans-serif;
+    --ds-font-display: Georgia, "Times New Roman", "Noto Naskh Arabic", serif;
+}
+
+.ax-filecard {
+    min-height: 100vh;
+}
+
+.ax-facts-list {
+    margin: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.ax-facts-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    border-bottom: 1px solid var(--ax-line);
+    padding-bottom: 10px;
+}
+
+.ax-facts-row dt {
+    font: 500 10px/1.6 var(--ds-font-text);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ax-faint);
+    margin: 0;
+}
+
+.ax-facts-row dd {
+    margin: 0;
+    text-align: right;
+    font-size: 14px;
+    color: var(--ax-white);
+}
+
+.ax-callout {
+    border: 1px solid var(--ax-line);
+    padding: 16px 18px;
+    margin: 18px 0;
+}
+
+.ax-callout-title {
+    margin: 0 0 6px;
+    font: 500 10px/1.6 var(--ds-font-text);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ax-faint);
+}
+
+.ax-callout-body {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--ax-mute);
+}
+
+.ax-closing {
+    margin: 22px 0 8px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--ax-faint);
+}
