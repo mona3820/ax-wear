@@ -7,8 +7,11 @@ html:root {
     --ds-font-display: Georgia, "Times New Roman", "Noto Naskh Arabic", serif;
 }
 
+/* The hosted build wraps the page in a padded card; full-bleed sections
+   escape it with negative margins. Recreate that outer gutter here. */
 .ax-filecard {
     min-height: 100vh;
+    padding: 0 var(--ax-pad);
 }
 
 .ax-facts-list {
