@@ -1,2 +1,4 @@
-html:root { background: #f3f1ec; }
-.ax-filecard { min-height: 100vh; }
+html:root { background: #f3f1ed; }
+/* the page uses full-bleed sections with negative margins, so the page needs the outer gutter */
+.ax-filecard { min-height: 100vh; padding: 0 var(--ax-pad); overflow-x: clip; }
+html, body { overflow-x: hidden; max-width: 100%; }
